@@ -10,6 +10,6 @@
 
 🗺 Vind je weg door onze applicatie
 
-* [🖥 Code](https://github.com/boudewijnbout/the-startup-chipper.dev)
-* [⚠️ Issues](https://github.com/boudewijnbout/the-startup-chipper.dev/issues)
-* [🌐 Live site](https://boudewijnbout.github.io/the-startup-chipper.dev/)
+* [🖥 Code](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje)
+* [⚠️ Issues](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje/issues)
+* [🌐 Live site](https://boudewijnbout.github.io/connect-your-tribe-fdnd-visitekaartje/)
