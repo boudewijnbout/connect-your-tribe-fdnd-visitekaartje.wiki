@@ -1,0 +1,1 @@
+Het testen door de door mij geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website. Ik was in eerste instantie ook vergeten om alt tags op images te zetten, dit soort kleine dingen kwamen tijdens het testen nog naar boven en zijn direct opgelost / aangepast.
