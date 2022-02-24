@@ -1,1 +1,3 @@
 Het testen door de door mij geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website. Tijdens het testen kwam ik nog tegen één grote bug aan, namelijk dat je tijdens de video helemaal naar rechts kon scrollen.
+
+Ik heb uiteindelijk de bug van het naar rechts scrollen opgelost door gebruik te maken van de overflow-x property in CSS. Helaas was deze bug fix uiteindelijk niet nodig, omdat ik uiteindelijk mijn eerste visitekaartje heb omgevormd tot het visitekaartje dat ik nu heb.
