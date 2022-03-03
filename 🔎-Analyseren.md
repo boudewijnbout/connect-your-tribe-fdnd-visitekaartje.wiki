@@ -1,6 +1,6 @@
 ## Opdracht
 
-In de eerste week van deze sprint moet ik een nieuwe versie van mijn visitekaartje maken, waarbij de data afkomstig is vanuit een aangeleverde REST Api.
+In de eerste week van deze sprint moest ik een nieuwe versie van mijn visitekaartje maken, waarbij de data afkomstig is vanuit een aangeleverde REST Api.
 
 ## Analyse
 
